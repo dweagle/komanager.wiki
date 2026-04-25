@@ -463,11 +463,3 @@ source komanager-venv/bin/activate
 python3 komanager.py -r
 deactivate
 ```
-
----
-
-## Advanced: Per-Status Overlay Overrides
-
-Each individual status under `use_overlays` (and `movie_new_release`) supports optional keys to override the backdrop size, use a custom image as the backdrop, and independently position the image and text overlays.
-
-See the **[Per-Status Overlay Overrides](Per-Status-Overlay-Overrides)** wiki page for full details.
