@@ -205,7 +205,7 @@ Each status supports these base keys:
 | `text` | The overlay text label |
 | `font_color` | Font color for this overlay (hex) |
 
-## Advanced: Per-Status Overlay Overrides
+### Advanced: Per-Status Overlay Overrides
 
 Each individual status under `use_overlays` (and `movie_new_release`) supports optional keys to override the backdrop size, use a custom image as the backdrop, and independently position the image and text overlays.
 
