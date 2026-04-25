@@ -24,7 +24,6 @@ KoManager generates customized YAML overlay and collection files for use with [K
 - [Connecting KoManager YAMLs to Kometa](#connecting-komanager-yamls-to-kometa)
 - [Scheduling](#scheduling)
 - [Manual Run](#manual-run)
-- [Advanced: Per-Status Overlay Overrides](Per-Status-Overlay-Overrides)
 
 ---
 
